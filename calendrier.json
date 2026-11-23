@@ -37329,14 +37329,6 @@
   },
   {
     "date": "2026-11-18",
-    "titre": "4eme tournoi de blitz de Metz Benko",
-    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74279",
-    "cadence": "Blitz",
-    "lieu": "57 - METZ",
-    "arbitre": "DILLENSCHNEIDER Erne"
-  },
-  {
-    "date": "2026-11-18",
     "titre": "501è Rapide FIDE Interchess -2000 (conseillé aux débutants adultes jeunes et enfants)",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74286",
     "cadence": "Rapide",
@@ -37542,14 +37534,6 @@
     "cadence": "Lente",
     "lieu": "54 - SAINT MAX",
     "arbitre": "SCHMITT Nicolas"
-  },
-  {
-    "date": "2026-11-21",
-    "titre": "130è Blitz FIDE Interchess -2000 (conseillé aux débutants adultes jeunes et enfants)",
-    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74288",
-    "cadence": "Blitz",
-    "lieu": "75 - PARIS",
-    "arbitre": "GRALL Gwenole"
   },
   {
     "date": "2026-11-21",
@@ -39086,6 +39070,22 @@
     "cadence": "Lente",
     "lieu": "34 - LATTES",
     "arbitre": "TUR Fabrice"
+  },
+  {
+    "date": "2026-11-28",
+    "titre": "Tournoi Permanent Lille Métropole A Phase 1",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74568",
+    "cadence": "Lente",
+    "lieu": "59 - NEUVILLE EN FERRAIN",
+    "arbitre": "DEGRAEVE Jean-Pierre"
+  },
+  {
+    "date": "2026-11-28",
+    "titre": "Tournoi Permanent Lille Métropole B Phase 1",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74567",
+    "cadence": "Lente",
+    "lieu": "59 - NEUVILLE EN FERRAIN",
+    "arbitre": "DEGRAEVE Jean-Pierre"
   },
   {
     "date": "2026-11-28",
@@ -41385,7 +41385,7 @@
   },
   {
     "date": "2026-12-12",
-    "titre": "Tournoi interne blitz se Saint-Dizier Décembre 2026",
+    "titre": "Tournoi interne blitz de Saint-Dizier Décembre 2026",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73197",
     "cadence": "Blitz",
     "lieu": "52 - SAINT DIZIER",
