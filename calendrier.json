@@ -38921,6 +38921,46 @@
   },
   {
     "date": "2026-11-28",
+    "titre": "Championnat Benjamin 63 2026",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74409",
+    "cadence": "Lente",
+    "lieu": "63 - CLERMONT FERRAND",
+    "arbitre": "FLOUZAT Jean-Marc"
+  },
+  {
+    "date": "2026-11-28",
+    "titre": "Championnat Cadet Junior 63 2026",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74411",
+    "cadence": "Lente",
+    "lieu": "63 - CLERMONT FERRAND",
+    "arbitre": "FLOUZAT Jean-Marc"
+  },
+  {
+    "date": "2026-11-28",
+    "titre": "Championnat Minime 63 2026",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74410",
+    "cadence": "Lente",
+    "lieu": "63 - CLERMONT FERRAND",
+    "arbitre": "FLOUZAT Jean-Marc"
+  },
+  {
+    "date": "2026-11-28",
+    "titre": "Championnat Petits poussins 63 2026",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74514",
+    "cadence": "Lente",
+    "lieu": "63 - CLERMONT FERRAND",
+    "arbitre": "FLOUZAT Jean-Marc"
+  },
+  {
+    "date": "2026-11-28",
+    "titre": "Championnat Poussin 63 2026",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74407",
+    "cadence": "Lente",
+    "lieu": "63 - CLERMONT FERRAND",
+    "arbitre": "FLOUZAT Jean-Marc"
+  },
+  {
+    "date": "2026-11-28",
     "titre": "Championnat Promotionnel Jeunes Féminines de la Thur Open U08-U10",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74348",
     "cadence": "Lente",
@@ -38934,6 +38974,14 @@
     "cadence": "Lente",
     "lieu": "68 - THANN",
     "arbitre": "CHAUSSON Remy"
+  },
+  {
+    "date": "2026-11-28",
+    "titre": "Championnat Pupilles 63 2026",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74408",
+    "cadence": "Lente",
+    "lieu": "63 - CLERMONT FERRAND",
+    "arbitre": "FLOUZAT Jean-Marc"
   },
   {
     "date": "2026-11-28",
@@ -39038,6 +39086,14 @@
     "cadence": "Lente",
     "lieu": "33 - BORDEAUX",
     "arbitre": "SALLETTE Alain"
+  },
+  {
+    "date": "2026-11-28",
+    "titre": "Rapide mensuel du CEIT novembre 2026",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74542",
+    "cadence": "Rapide",
+    "lieu": "31 - TOULOUSE",
+    "arbitre": "VAN ELST Andreas"
   },
   {
     "date": "2026-11-28",
@@ -39457,6 +39513,14 @@
   },
   {
     "date": "2026-12-02",
+    "titre": "Championnat des Bouches-du-Rhône Scolaires 2026 des Ecoles - Zone Berre L'Etang",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74578",
+    "cadence": "Lente",
+    "lieu": "13 - BERRE L'ETANG",
+    "arbitre": "CHAZEAU Laineur-Loth"
+  },
+  {
+    "date": "2026-12-02",
     "titre": "Championnat des ecoles primaires 06 secteur Riviera chess club 2026",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74347",
     "cadence": "Lente",
@@ -39694,6 +39758,14 @@
     "cadence": "Blitz",
     "lieu": "30 - VERGEZE",
     "arbitre": "FOSSELLA Manuel"
+  },
+  {
+    "date": "2026-12-04",
+    "titre": "Blitz mensuel du CEIT décembre 2026",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74544",
+    "cadence": "Blitz",
+    "lieu": "31 - TOULOUSE",
+    "arbitre": "VAN ELST Andreas"
   },
   {
     "date": "2026-12-04",
@@ -39937,6 +40009,14 @@
   },
   {
     "date": "2026-12-05",
+    "titre": "Blitz Society rapide du samedi 5 décembre -1700",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74579",
+    "cadence": "Blitz",
+    "lieu": "75 - PARIS",
+    "arbitre": "GOBERT Simon"
+  },
+  {
+    "date": "2026-12-05",
     "titre": "Challenge Laborie décembre 2026",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73982",
     "cadence": "Lente",
@@ -40171,6 +40251,14 @@
     "date": "2026-12-05",
     "titre": "Expresso du Roi So' 34 - 12-2026 - Tournoi B",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74384",
+    "cadence": "Lente",
+    "lieu": "78 - LE CHESNAY",
+    "arbitre": "CLAISSE Patrick"
+  },
+  {
+    "date": "2026-12-05",
+    "titre": "Expresso du Roi So' 34 - 12-2026 - Tournoi C (Non classés)",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74572",
     "cadence": "Lente",
     "lieu": "78 - LE CHESNAY",
     "arbitre": "CLAISSE Patrick"
@@ -40705,6 +40793,30 @@
   },
   {
     "date": "2026-12-06",
+    "titre": "Championnat interdépartemental jeunes U08-U10 2026 18-36-41",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74592",
+    "cadence": "Lente",
+    "lieu": "18 - BOURGES",
+    "arbitre": "GUINEFOLLEAU Marc"
+  },
+  {
+    "date": "2026-12-06",
+    "titre": "Championnat interdépartemental jeunes U12 2026 18-36-41",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74593",
+    "cadence": "Lente",
+    "lieu": "18 - BOURGES",
+    "arbitre": "GUINEFOLLEAU Marc"
+  },
+  {
+    "date": "2026-12-06",
+    "titre": "Championnat interdépartemental jeunes U18-U20 2026 18-36-41.",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74600",
+    "cadence": "Lente",
+    "lieu": "18 - BOURGES",
+    "arbitre": "GUINEFOLLEAU Marc"
+  },
+  {
+    "date": "2026-12-06",
     "titre": "Corsica Chess Club -Groupe C - 2026",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74482",
     "cadence": "Lente",
@@ -40721,11 +40833,27 @@
   },
   {
     "date": "2026-12-06",
+    "titre": "Rapide Blitz Society du 06-12-2026",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74581",
+    "cadence": "Blitz",
+    "lieu": "75 - PARIS",
+    "arbitre": "AUDER Benjamin"
+  },
+  {
+    "date": "2026-12-06",
     "titre": "Rapide Du Lagon Masters 2026",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73261",
     "cadence": "Rapide",
-    "lieu": "9A - SAINT LEU",
+    "lieu": "9A - SAINT GILLES",
     "arbitre": "LUTARD Florian"
+  },
+  {
+    "date": "2026-12-06",
+    "titre": "Rapide du Lagon Ti Bout'Chou 2026",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74574",
+    "cadence": "Rapide",
+    "lieu": "9A - SAINT GILLES",
+    "arbitre": "LASCELLES LLOYD Haro"
   },
   {
     "date": "2026-12-06",
@@ -41281,6 +41409,14 @@
   },
   {
     "date": "2026-12-12",
+    "titre": "Blitz Society rapide du samedi 12 décembre -1700",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74580",
+    "cadence": "Blitz",
+    "lieu": "75 - PARIS",
+    "arbitre": "GOBERT Simon"
+  },
+  {
+    "date": "2026-12-12",
     "titre": "Championnat d'automne Annecy 2026 r5-7",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73044",
     "cadence": "Lente",
@@ -41406,54 +41542,6 @@
     "cadence": "Lente",
     "lieu": "73 - AIX LES BAINS",
     "arbitre": "FRION Sandrine"
-  },
-  {
-    "date": "2026-12-13",
-    "titre": "Championnat Benjamin 63 2026",
-    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74409",
-    "cadence": "Lente",
-    "lieu": "63 - CLERMONT FERRAND",
-    "arbitre": "FLOUZAT Jean-Marc"
-  },
-  {
-    "date": "2026-12-13",
-    "titre": "Championnat Cadet Junior 63 2026",
-    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74411",
-    "cadence": "Lente",
-    "lieu": "63 - CLERMONT FERRAND",
-    "arbitre": "FLOUZAT Jean-Marc"
-  },
-  {
-    "date": "2026-12-13",
-    "titre": "Championnat Minime 63 2026",
-    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74410",
-    "cadence": "Lente",
-    "lieu": "63 - CLERMONT FERRAND",
-    "arbitre": "FLOUZAT Jean-Marc"
-  },
-  {
-    "date": "2026-12-13",
-    "titre": "Championnat Petits poussins 63 2026",
-    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74514",
-    "cadence": "Lente",
-    "lieu": "63 - CLERMONT FERRAND",
-    "arbitre": "FLOUZAT Jean-Marc"
-  },
-  {
-    "date": "2026-12-13",
-    "titre": "Championnat Poussin 63 2026",
-    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74407",
-    "cadence": "Lente",
-    "lieu": "63 - CLERMONT FERRAND",
-    "arbitre": "FLOUZAT Jean-Marc"
-  },
-  {
-    "date": "2026-12-13",
-    "titre": "Championnat Pupilles 63 2026",
-    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74408",
-    "cadence": "Lente",
-    "lieu": "63 - CLERMONT FERRAND",
-    "arbitre": "FLOUZAT Jean-Marc"
   },
   {
     "date": "2026-12-13",
@@ -41590,6 +41678,14 @@
     "cadence": "Lente",
     "lieu": "29 - PONT L'ABBE",
     "arbitre": "PRIGENT Jerome"
+  },
+  {
+    "date": "2026-12-16",
+    "titre": "Championnat des lycéens du Nord (La Réunion 2026)",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74573",
+    "cadence": "Lente",
+    "lieu": "9A - SAINTE MARIE",
+    "arbitre": "PRETET Thierry"
   },
   {
     "date": "2026-12-16",
@@ -41817,6 +41913,14 @@
   },
   {
     "date": "2026-12-19",
+    "titre": "2eme Tournoi Interne Tresses 2026-2027",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74594",
+    "cadence": "Lente",
+    "lieu": "33 - TRESSES",
+    "arbitre": "FEIT Jean-Luc"
+  },
+  {
+    "date": "2026-12-19",
     "titre": "30e Trophée de Noel Jeunes de Ste Foy Echecs",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74330",
     "cadence": "Lente",
@@ -41926,6 +42030,14 @@
     "cadence": "Lente",
     "lieu": "39 - LONS LE SAUNIER",
     "arbitre": "MINAUD Olivier"
+  },
+  {
+    "date": "2026-12-19",
+    "titre": "Blitz Society rapide du samedi 19 décembre -1700",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74582",
+    "cadence": "Blitz",
+    "lieu": "75 - PARIS",
+    "arbitre": "GOBERT Simon"
   },
   {
     "date": "2026-12-19",
@@ -42073,6 +42185,14 @@
   },
   {
     "date": "2026-12-19",
+    "titre": "Rapide mensuel du CEIT décembre 2026",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74543",
+    "cadence": "Rapide",
+    "lieu": "31 - TOULOUSE",
+    "arbitre": "VAN ELST Andreas"
+  },
+  {
+    "date": "2026-12-19",
     "titre": "Tournoi ecole d'échecs du Vésinet T4 2026",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74435",
     "cadence": "Lente",
@@ -42121,7 +42241,7 @@
   },
   {
     "date": "2026-12-20",
-    "titre": "10è Open FIDE d'Agneaux Saint-Lô (-2400)",
+    "titre": "10û´ Open FIDE d'Agneaux Saint-LûÇ (-2400)",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74306",
     "cadence": "Lente",
     "lieu": "50 - AGNEAUX",
@@ -42145,7 +42265,7 @@
   },
   {
     "date": "2026-12-20",
-    "titre": "18ème Open International d'échecs de Rouen",
+    "titre": "18û´me Open International d'ûˋchecs de Rouen",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73124",
     "cadence": "Lente",
     "lieu": "76 - ROUEN",
@@ -42153,7 +42273,7 @@
   },
   {
     "date": "2026-12-20",
-    "titre": "18ème Open d'échecs de Rouen -1700",
+    "titre": "18û´me Open d'ûˋchecs de Rouen -1700",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73125",
     "cadence": "Lente",
     "lieu": "76 - ROUEN",
@@ -42177,7 +42297,7 @@
   },
   {
     "date": "2026-12-20",
-    "titre": "1er tournoi international d'échecs de Sarcelles -2000",
+    "titre": "1er tournoi international d'ûˋchecs de Sarcelles -2000",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74530",
     "cadence": "Lente",
     "lieu": "95 - SARCELLES",
@@ -42193,7 +42313,7 @@
   },
   {
     "date": "2026-12-20",
-    "titre": "2éme Rapide International de Noisiel",
+    "titre": "2ûˋme Rapide International de Noisiel",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=72614",
     "cadence": "Rapide",
     "lieu": "77 - NOISIEL",
@@ -42201,7 +42321,7 @@
   },
   {
     "date": "2026-12-20",
-    "titre": "3e Open FIDE Lent Culture-Échecs moins de 2200",
+    "titre": "3e Open FIDE Lent Culture-ûchecs moins de 2200",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73775",
     "cadence": "Lente",
     "lieu": "92 - SURESNES",
@@ -42209,7 +42329,7 @@
   },
   {
     "date": "2026-12-20",
-    "titre": "3ème Open de Noël Territoires Thionville-Fensch et Val d'Alzette (-2400)",
+    "titre": "3û´me Open de Noû¨l Territoires Thionville-Fensch et Val d'Alzette (-2400)",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74491",
     "cadence": "Lente",
     "lieu": "57 - TRESSANGE",
@@ -42217,7 +42337,7 @@
   },
   {
     "date": "2026-12-20",
-    "titre": "4ème Festival Fide Pascal Gerfault Tournoi A (-2400)",
+    "titre": "4û´me Festival Fide Pascal Gerfault Tournoi A (-2400)",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73828",
     "cadence": "Lente",
     "lieu": "49 - CHOLET",
@@ -42225,7 +42345,7 @@
   },
   {
     "date": "2026-12-20",
-    "titre": "4ème Festival Fide Pascal Gerfault Tournoi B (-2400)",
+    "titre": "4û´me Festival Fide Pascal Gerfault Tournoi B (-2400)",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73829",
     "cadence": "Lente",
     "lieu": "49 - CHOLET",
@@ -42233,7 +42353,7 @@
   },
   {
     "date": "2026-12-20",
-    "titre": "4ème Festival Fide Pascal Gerfault Tournoi C (-2400)",
+    "titre": "4û´me Festival Fide Pascal Gerfault Tournoi C (-2400)",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73830",
     "cadence": "Lente",
     "lieu": "49 - CHOLET",
@@ -42241,7 +42361,7 @@
   },
   {
     "date": "2026-12-20",
-    "titre": "4ème Festival Fide Pascal Gerfault Tournoi D (-2400)",
+    "titre": "4û´me Festival Fide Pascal Gerfault Tournoi D (-2400)",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73831",
     "cadence": "Lente",
     "lieu": "49 - CHOLET",
@@ -42249,7 +42369,7 @@
   },
   {
     "date": "2026-12-20",
-    "titre": "4ème Festival Fide Pascal Gerfault Tournoi E (-2400)",
+    "titre": "4û´me Festival Fide Pascal Gerfault Tournoi E (-2400)",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73832",
     "cadence": "Lente",
     "lieu": "49 - CHOLET",
@@ -42257,7 +42377,7 @@
   },
   {
     "date": "2026-12-20",
-    "titre": "9ème Open FIDE de Sucé-sur-Erdre - Open A",
+    "titre": "9û´me Open FIDE de Sucûˋ-sur-Erdre - Open A",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73031",
     "cadence": "Lente",
     "lieu": "44 - SUCE SUR ERDRE",
@@ -42265,7 +42385,7 @@
   },
   {
     "date": "2026-12-20",
-    "titre": "9ème Open FIDE de Sucé-sur-Erdre - Open B",
+    "titre": "9û´me Open FIDE de Sucûˋ-sur-Erdre - Open B",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73032",
     "cadence": "Lente",
     "lieu": "44 - SUCE SUR ERDRE",
@@ -42273,7 +42393,7 @@
   },
   {
     "date": "2026-12-20",
-    "titre": "9ème Open FIDE de Sucé-sur-Erdre - Open C",
+    "titre": "9û´me Open FIDE de Sucûˋ-sur-Erdre - Open C",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73033",
     "cadence": "Lente",
     "lieu": "44 - SUCE SUR ERDRE",
@@ -42281,7 +42401,7 @@
   },
   {
     "date": "2026-12-20",
-    "titre": "9ème Open FIDE de Sucé-sur-Erdre - Open Jeunes",
+    "titre": "9û´me Open FIDE de Sucûˋ-sur-Erdre - Open Jeunes",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73034",
     "cadence": "Lente",
     "lieu": "44 - SUCE SUR ERDRE",
@@ -42289,7 +42409,15 @@
   },
   {
     "date": "2026-12-20",
-    "titre": "Championnat Interdépartemental Jeunes - Phase Picardie 2026 - U10",
+    "titre": "Blitz de Noû¨l de Cûˋbazat 2026",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74554",
+    "cadence": "Blitz",
+    "lieu": "63 - CEBAZAT",
+    "arbitre": "BOYADJIS Philippe"
+  },
+  {
+    "date": "2026-12-20",
+    "titre": "Championnat Interdûˋpartemental Jeunes - Phase Picardie 2026 - U10",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74395",
     "cadence": "Lente",
     "lieu": "60 - PONT SAINTE MAXENCE",
@@ -42297,7 +42425,7 @@
   },
   {
     "date": "2026-12-20",
-    "titre": "Championnat Interdépartemental Jeunes - Phase Picardie 2026 - U12",
+    "titre": "Championnat Interdûˋpartemental Jeunes - Phase Picardie 2026 - U12",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74394",
     "cadence": "Lente",
     "lieu": "60 - PONT SAINTE MAXENCE",
@@ -42305,7 +42433,7 @@
   },
   {
     "date": "2026-12-20",
-    "titre": "Championnat Interdépartemental Jeunes - Phase Picardie 2026 - U14",
+    "titre": "Championnat Interdûˋpartemental Jeunes - Phase Picardie 2026 - U14",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74393",
     "cadence": "Lente",
     "lieu": "60 - PONT SAINTE MAXENCE",
@@ -42313,7 +42441,7 @@
   },
   {
     "date": "2026-12-20",
-    "titre": "Championnat Interdépartemental Jeunes - Phase Picardie 2026 - U16",
+    "titre": "Championnat Interdûˋpartemental Jeunes - Phase Picardie 2026 - U16",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74392",
     "cadence": "Lente",
     "lieu": "60 - PONT SAINTE MAXENCE",
@@ -42321,7 +42449,7 @@
   },
   {
     "date": "2026-12-20",
-    "titre": "Championnat Interdépartemental Jeunes - Phase Picardie 2026 - U18-U20",
+    "titre": "Championnat Interdûˋpartemental Jeunes - Phase Picardie 2026 - U18-U20",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74391",
     "cadence": "Lente",
     "lieu": "60 - PONT SAINTE MAXENCE",
@@ -42329,7 +42457,7 @@
   },
   {
     "date": "2026-12-20",
-    "titre": "Championnat Interdépartemental Jeunes - Phase Picardie 2026 - U8",
+    "titre": "Championnat Interdûˋpartemental Jeunes - Phase Picardie 2026 - U8",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74396",
     "cadence": "Lente",
     "lieu": "60 - PONT SAINTE MAXENCE",
@@ -42337,7 +42465,7 @@
   },
   {
     "date": "2026-12-20",
-    "titre": "Championnat du Val d'Oise des Collèges et Lycées 2026-2027",
+    "titre": "Championnat du Val d'Oise des Collû´ges et Lycûˋes 2026-2027",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74525",
     "cadence": "Lente",
     "lieu": "95 - JOUY LE MOUTIER",
@@ -42393,6 +42521,14 @@
   },
   {
     "date": "2026-12-20",
+    "titre": "Coupe Loubatiû´re des Hautes Pyrûˋnûˋes 2026",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74545",
+    "cadence": "Lente",
+    "lieu": "65 - LOURES BAROUSSE",
+    "arbitre": "GOSSELIN Vincent"
+  },
+  {
+    "date": "2026-12-20",
     "titre": "Grand Open International d'Echecs de Bayonne 2026 (-2400)",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74355",
     "cadence": "Lente",
@@ -42401,7 +42537,7 @@
   },
   {
     "date": "2026-12-20",
-    "titre": "Open Vétérans et Seniors plus - Cambrai 2026",
+    "titre": "Open Vûˋtûˋrans et Seniors plus - Cambrai 2026",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=72754",
     "cadence": "Lente",
     "lieu": "59 - CAMBRAI",
@@ -42409,7 +42545,7 @@
   },
   {
     "date": "2026-12-20",
-    "titre": "Open de Noël de Toulon 2026 -1800",
+    "titre": "Open de Noû¨l de Toulon 2026 -1800",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74224",
     "cadence": "Lente",
     "lieu": "83 - TOULON",
@@ -42417,7 +42553,7 @@
   },
   {
     "date": "2026-12-20",
-    "titre": "Phase Interdépartementale NPC 2026 - U08",
+    "titre": "Phase Interdûˋpartementale NPC 2026 - U08",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74508",
     "cadence": "Lente",
     "lieu": "59 - HAZEBROUCK",
@@ -42425,7 +42561,7 @@
   },
   {
     "date": "2026-12-20",
-    "titre": "Phase Interdépartementale NPC 2026 - U10",
+    "titre": "Phase Interdûˋpartementale NPC 2026 - U10",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74507",
     "cadence": "Lente",
     "lieu": "59 - HAZEBROUCK",
@@ -42433,7 +42569,7 @@
   },
   {
     "date": "2026-12-20",
-    "titre": "Phase Interdépartementale NPC 2026 - U12 (-1800)",
+    "titre": "Phase Interdûˋpartementale NPC 2026 - U12 (-1800)",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74506",
     "cadence": "Lente",
     "lieu": "59 - HAZEBROUCK",
@@ -42441,7 +42577,7 @@
   },
   {
     "date": "2026-12-20",
-    "titre": "Phase Interdépartementale NPC 2026 - U14 (-1800)",
+    "titre": "Phase Interdûˋpartementale NPC 2026 - U14 (-1800)",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74505",
     "cadence": "Lente",
     "lieu": "59 - HAZEBROUCK",
@@ -42449,7 +42585,7 @@
   },
   {
     "date": "2026-12-20",
-    "titre": "Phase Interdépartementale NPC 2026 - U16 (-1800)",
+    "titre": "Phase Interdûˋpartementale NPC 2026 - U16 (-1800)",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74504",
     "cadence": "Lente",
     "lieu": "59 - HAZEBROUCK",
@@ -42457,7 +42593,7 @@
   },
   {
     "date": "2026-12-20",
-    "titre": "Phase Interdépartementale NPC 2026 - U18-U20 (-1800)",
+    "titre": "Phase Interdûˋpartementale NPC 2026 - U18-U20 (-1800)",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74503",
     "cadence": "Lente",
     "lieu": "59 - HAZEBROUCK",
@@ -42465,7 +42601,7 @@
   },
   {
     "date": "2026-12-20",
-    "titre": "Rapide FIDE -1500 Elo Perpignan 20 Décembre 2026",
+    "titre": "Rapide FIDE -1500 Elo Perpignan 20 Dûˋcembre 2026",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74154",
     "cadence": "Rapide",
     "lieu": "66 - PERPIGNAN",
@@ -42473,7 +42609,7 @@
   },
   {
     "date": "2026-12-20",
-    "titre": "Rapide FIDE Perpignan 20 Décembre 2026",
+    "titre": "Rapide FIDE Perpignan 20 Dûˋcembre 2026",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74155",
     "cadence": "Rapide",
     "lieu": "66 - PERPIGNAN",
@@ -42489,7 +42625,15 @@
   },
   {
     "date": "2026-12-20",
-    "titre": "Rapide de Noël 2026 - Club 608 - Annette K",
+    "titre": "Rapide de Noel de l'Echiquier de Saint Julien 2026",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74615",
+    "cadence": "Rapide",
+    "lieu": "83 - SAINT JULIEN",
+    "arbitre": "PELLICANO Marc"
+  },
+  {
+    "date": "2026-12-20",
+    "titre": "Rapide de Noû¨l 2026 - Club 608 - Annette K",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74531",
     "cadence": "Rapide",
     "lieu": "75 - PARIS",
@@ -42497,7 +42641,7 @@
   },
   {
     "date": "2026-12-20",
-    "titre": "Tournoi Jeunes de Noël de Saint-Raphaël 2026",
+    "titre": "Tournoi Jeunes de Noû¨l de Saint-Raphaû¨l 2026",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74522",
     "cadence": "Lente",
     "lieu": "83 - SAINT RAPHAEL",
@@ -42505,7 +42649,7 @@
   },
   {
     "date": "2026-12-20",
-    "titre": "Tournoi de Noël 2026 de l'Echiquier Hennebontais - Tournoi Jeunes",
+    "titre": "Tournoi de Noû¨l 2026 de l'Echiquier Hennebontais - Tournoi Jeunes",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73432",
     "cadence": "Lente",
     "lieu": "56 - HENNEBONT",
@@ -42513,7 +42657,7 @@
   },
   {
     "date": "2026-12-20",
-    "titre": "Tournoi de Noël 2026 de l'Echiquier Hennebontais - Tournoi Principal",
+    "titre": "Tournoi de Noû¨l 2026 de l'Echiquier Hennebontais - Tournoi Principal",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73472",
     "cadence": "Lente",
     "lieu": "56 - HENNEBONT",
@@ -42521,7 +42665,7 @@
   },
   {
     "date": "2026-12-20",
-    "titre": "Tournoi de Noël 2026 de l'échiquier Guichenais",
+    "titre": "Tournoi de Noû¨l 2026 de l'ûˋchiquier Guichenais",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74488",
     "cadence": "Lente",
     "lieu": "35 - GUICHEN",
@@ -42537,7 +42681,7 @@
   },
   {
     "date": "2026-12-20",
-    "titre": "Trophée Blitz Metropole de Lyon du dimanche 20 décembre 2026",
+    "titre": "Trophûˋe Blitz Metropole de Lyon du dimanche 20 dûˋcembre 2026",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73769",
     "cadence": "Blitz",
     "lieu": "69 - LYON",
