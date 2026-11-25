@@ -32825,14 +32825,6 @@
   },
   {
     "date": "2026-10-30",
-    "titre": "2ème Festival d'Echecs Roque n'Panazol - Tournoi Ding (-2400)",
-    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=71427",
-    "cadence": "Lente",
-    "lieu": "87 - PANAZOL",
-    "arbitre": "LUCAZEAU Alain"
-  },
-  {
-    "date": "2026-10-30",
     "titre": "2ème Festival d'Echecs Roque n'Panazol - Tournoi Kortchnoï (-2400)",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=71425",
     "cadence": "Lente",
@@ -33043,14 +33035,6 @@
     "date": "2026-10-31",
     "titre": "2ème Festival d'Echecs Roque n'Panazol - Tournoi Capablanca (-2400)",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=71429",
-    "cadence": "Lente",
-    "lieu": "87 - PANAZOL",
-    "arbitre": "LUCAZEAU Alain"
-  },
-  {
-    "date": "2026-10-31",
-    "titre": "2ème Festival d'Echecs Roque n'Panazol - Tournoi Ding (-2400)",
-    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=71427",
     "cadence": "Lente",
     "lieu": "87 - PANAZOL",
     "arbitre": "LUCAZEAU Alain"
@@ -33331,14 +33315,6 @@
     "date": "2026-11-01",
     "titre": "2ème Festival d'Echecs Roque n'Panazol - Tournoi Capablanca (-2400)",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=71429",
-    "cadence": "Lente",
-    "lieu": "87 - PANAZOL",
-    "arbitre": "LUCAZEAU Alain"
-  },
-  {
-    "date": "2026-11-01",
-    "titre": "2ème Festival d'Echecs Roque n'Panazol - Tournoi Ding (-2400)",
-    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=71427",
     "cadence": "Lente",
     "lieu": "87 - PANAZOL",
     "arbitre": "LUCAZEAU Alain"
@@ -37681,14 +37657,6 @@
   },
   {
     "date": "2026-11-21",
-    "titre": "Championnat de la Loire 2026-2027 r2",
-    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=72869",
-    "cadence": "Lente",
-    "lieu": "42 - SAINT ETIENNE",
-    "arbitre": "JOLY Christian"
-  },
-  {
-    "date": "2026-11-21",
     "titre": "Championnat du Finistère TC 2026-2027 r1-2",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74065",
     "cadence": "Lente",
@@ -39513,6 +39481,22 @@
   },
   {
     "date": "2026-12-02",
+    "titre": "Championnat de Saône et Loire des collèges 2026-27",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74655",
+    "cadence": "Lente",
+    "lieu": "71 - LOUHANS",
+    "arbitre": "MANGONE Pierre"
+  },
+  {
+    "date": "2026-12-02",
+    "titre": "Championnat de Saône et Loire des écoles 2026-27",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74657",
+    "cadence": "Lente",
+    "lieu": "71 - LOUHANS",
+    "arbitre": "MANGONE Pierre"
+  },
+  {
+    "date": "2026-12-02",
     "titre": "Championnat des Bouches-du-Rhône Scolaires 2026 des Ecoles - Zone Berre L'Etang",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74578",
     "cadence": "Lente",
@@ -40105,6 +40089,14 @@
   },
   {
     "date": "2026-12-05",
+    "titre": "Championnat de la Loire 2026-2027 r2-3",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=72870",
+    "cadence": "Lente",
+    "lieu": "42 - SAINT CHAMOND",
+    "arbitre": "JOLY Christian"
+  },
+  {
+    "date": "2026-12-05",
     "titre": "Championnat des Côtes d'Armor Jeunes 2026 U12",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74245",
     "cadence": "Lente",
@@ -40641,6 +40633,30 @@
   },
   {
     "date": "2026-12-06",
+    "titre": "Championnat de la Loire 2026-2027 r2-3",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=72870",
+    "cadence": "Lente",
+    "lieu": "42 - SAINT CHAMOND",
+    "arbitre": "JOLY Christian"
+  },
+  {
+    "date": "2026-12-06",
+    "titre": "Championnat de l’Yonne Jeunes 2027 - U08",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74654",
+    "cadence": "Lente",
+    "lieu": "89 - AVALLON",
+    "arbitre": "CORBET Laurent"
+  },
+  {
+    "date": "2026-12-06",
+    "titre": "Championnat de l’Yonne Jeunes 2027 - U10",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74656",
+    "cadence": "Lente",
+    "lieu": "89 - AVALLON",
+    "arbitre": "CORBET Laurent"
+  },
+  {
+    "date": "2026-12-06",
     "titre": "Championnat des Côtes d'Armor Jeunes 2026 U12",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74245",
     "cadence": "Lente",
@@ -40921,6 +40937,14 @@
   },
   {
     "date": "2026-12-07",
+    "titre": "Championnat de la Loire 2026-2027 r2-3",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=72870",
+    "cadence": "Lente",
+    "lieu": "42 - SAINT CHAMOND",
+    "arbitre": "JOLY Christian"
+  },
+  {
+    "date": "2026-12-07",
     "titre": "Championnat des Yvelines 2026 Séniors Plus et Vétérans r5-7",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73498",
     "cadence": "Lente",
@@ -40985,11 +41009,27 @@
   },
   {
     "date": "2026-12-08",
+    "titre": "50eme échecs et malt",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74612",
+    "cadence": "Lente",
+    "lieu": "93 - PANTIN",
+    "arbitre": "AZZEGAG Jocelyn"
+  },
+  {
+    "date": "2026-12-08",
     "titre": "Championnat d'automne Annecy 2026 r5-7",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73044",
     "cadence": "Lente",
     "lieu": "74 - ANNECY",
     "arbitre": "TRAVAILLOUX Dimitri"
+  },
+  {
+    "date": "2026-12-08",
+    "titre": "Championnat de la Loire 2026-2027 r2-3",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=72870",
+    "cadence": "Lente",
+    "lieu": "42 - SAINT CHAMOND",
+    "arbitre": "JOLY Christian"
   },
   {
     "date": "2026-12-08",
@@ -41041,6 +41081,14 @@
   },
   {
     "date": "2026-12-09",
+    "titre": "516è Rapide FIDE Interchess -2000 (conseillé aux débutants adultes jeunes et enfants)",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74621",
+    "cadence": "Rapide",
+    "lieu": "75 - PARIS",
+    "arbitre": "GRALL Gwenole"
+  },
+  {
+    "date": "2026-12-09",
     "titre": "Championnat Départemental Scolaire 77 2026-2027 - Colleges",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73839",
     "cadence": "Lente",
@@ -41086,6 +41134,22 @@
     "cadence": "Lente",
     "lieu": "74 - ANNECY",
     "arbitre": "TRAVAILLOUX Dimitri"
+  },
+  {
+    "date": "2026-12-09",
+    "titre": "Championnat de la Loire 2026-2027 r2-3",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=72870",
+    "cadence": "Lente",
+    "lieu": "42 - SAINT CHAMOND",
+    "arbitre": "JOLY Christian"
+  },
+  {
+    "date": "2026-12-09",
+    "titre": "Championnat des Bouches-du-Rhône Scolaires 2026 des Ecoles - Zone Marseille 1ère date",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74624",
+    "cadence": "Lente",
+    "lieu": "13 - MARSEILLE",
+    "arbitre": "CHAZEAU Laineur-Loth"
   },
   {
     "date": "2026-12-09",
@@ -41169,11 +41233,27 @@
   },
   {
     "date": "2026-12-10",
+    "titre": "517è Rapide FIDE Interchess",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74622",
+    "cadence": "Rapide",
+    "lieu": "75 - PARIS",
+    "arbitre": "GRALL Gwenole"
+  },
+  {
+    "date": "2026-12-10",
     "titre": "Championnat d'automne Annecy 2026 r5-7",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73044",
     "cadence": "Lente",
     "lieu": "74 - ANNECY",
     "arbitre": "TRAVAILLOUX Dimitri"
+  },
+  {
+    "date": "2026-12-10",
+    "titre": "Championnat de la Loire 2026-2027 r2-3",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=72870",
+    "cadence": "Lente",
+    "lieu": "42 - SAINT CHAMOND",
+    "arbitre": "JOLY Christian"
   },
   {
     "date": "2026-12-10",
@@ -41241,6 +41321,14 @@
   },
   {
     "date": "2026-12-11",
+    "titre": "25è Marathon de Blitz FIDE Interchess",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74643",
+    "cadence": "Blitz",
+    "lieu": "75 - PARIS",
+    "arbitre": "GRALL Gwenole"
+  },
+  {
+    "date": "2026-12-11",
     "titre": "2ème soirée open blitz de Maisons-Laffitte 2026-2027",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73356",
     "cadence": "Blitz",
@@ -41273,6 +41361,14 @@
   },
   {
     "date": "2026-12-11",
+    "titre": "Championnat de la Loire 2026-2027 r2-3",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=72870",
+    "cadence": "Lente",
+    "lieu": "42 - SAINT CHAMOND",
+    "arbitre": "JOLY Christian"
+  },
+  {
+    "date": "2026-12-11",
     "titre": "Championnat des Yvelines 2026 Séniors Plus et Vétérans r5-7",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73498",
     "cadence": "Lente",
@@ -41294,6 +41390,14 @@
     "cadence": "Blitz",
     "lieu": "92 - SURESNES",
     "arbitre": "BASTIEN Andre"
+  },
+  {
+    "date": "2026-12-11",
+    "titre": "PrixDeBlitz Echiquier Nanceien 26-27 Tournoi 2",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74620",
+    "cadence": "Blitz",
+    "lieu": "54 - NANCY",
+    "arbitre": "RITTIE Daniel"
   },
   {
     "date": "2026-12-11",
@@ -41337,11 +41441,35 @@
   },
   {
     "date": "2026-12-12",
+    "titre": "307è Open FIDE Interchess de 3 Rondes (réservé elo fide de 1700 à 2200)",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74644",
+    "cadence": "Lente",
+    "lieu": "75 - PARIS",
+    "arbitre": "GRALL Gwenole"
+  },
+  {
+    "date": "2026-12-12",
+    "titre": "308è Open FIDE Interchess de 3 Rondes -1700",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74645",
+    "cadence": "Lente",
+    "lieu": "75 - PARIS",
+    "arbitre": "GRALL Gwenole"
+  },
+  {
+    "date": "2026-12-12",
     "titre": "32ème Tournoi Jeunes CSME ACAL",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74147",
     "cadence": "Lente",
     "lieu": "95 - EPINAY SUR SEINE",
     "arbitre": "LAUER Alban"
+  },
+  {
+    "date": "2026-12-12",
+    "titre": "518è Rapide FIDE Interchess -2000 (réservé aux débutants adultes jeunes et enfants)",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74646",
+    "cadence": "Rapide",
+    "lieu": "75 - PARIS",
+    "arbitre": "GRALL Gwenole"
   },
   {
     "date": "2026-12-12",
@@ -41449,11 +41577,27 @@
   },
   {
     "date": "2026-12-12",
+    "titre": "Championnat de la Loire 2026-2027 r2-3",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=72870",
+    "cadence": "Lente",
+    "lieu": "42 - SAINT CHAMOND",
+    "arbitre": "JOLY Christian"
+  },
+  {
+    "date": "2026-12-12",
     "titre": "Championnat des Yvelines 2026 Séniors Plus et Vétérans r5-7",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73498",
     "cadence": "Lente",
     "lieu": "78 - FONTENAY LE FLEURY",
     "arbitre": "CLAISSE Patrick"
+  },
+  {
+    "date": "2026-12-12",
+    "titre": "Circuit Jeunes de la Loire 2026-2027 étape 1",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74601",
+    "cadence": "Lente",
+    "lieu": "42 - SAINT JUST SAINT RAMBERT",
+    "arbitre": "PRADEL Philippe"
   },
   {
     "date": "2026-12-12",
@@ -41545,6 +41689,22 @@
   },
   {
     "date": "2026-12-13",
+    "titre": "Blitz society Rapide du 13 Décembre 2026",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74607",
+    "cadence": "Blitz",
+    "lieu": "75 - PARIS",
+    "arbitre": "GOBERT Stephane"
+  },
+  {
+    "date": "2026-12-13",
+    "titre": "Championnat de la Loire 2026-2027 r2-3",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=72870",
+    "cadence": "Lente",
+    "lieu": "42 - SAINT CHAMOND",
+    "arbitre": "JOLY Christian"
+  },
+  {
+    "date": "2026-12-13",
     "titre": "Championnat des Yvelines 2026 Séniors Plus et Vétérans r5-7",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73498",
     "cadence": "Lente",
@@ -41558,6 +41718,14 @@
     "cadence": "Lente",
     "lieu": "2B - BASTIA",
     "arbitre": "ORSONI Jean-Philippe"
+  },
+  {
+    "date": "2026-12-13",
+    "titre": "Open de Noel 2026 de Petit Bourg",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74602",
+    "cadence": "Lente",
+    "lieu": "9C - PETIT BOURG",
+    "arbitre": "MAROT Philippe"
   },
   {
     "date": "2026-12-13",
@@ -41582,6 +41750,14 @@
     "cadence": "Rapide",
     "lieu": "9A - LES AVIRONS",
     "arbitre": "BARRE Jean-Marie"
+  },
+  {
+    "date": "2026-12-14",
+    "titre": "Championnat de la Loire 2026-2027 r2-3",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=72870",
+    "cadence": "Lente",
+    "lieu": "42 - SAINT CHAMOND",
+    "arbitre": "JOLY Christian"
   },
   {
     "date": "2026-12-14",
@@ -41625,6 +41801,14 @@
   },
   {
     "date": "2026-12-15",
+    "titre": "Championnat de la Loire 2026-2027 r2-3",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=72870",
+    "cadence": "Lente",
+    "lieu": "42 - SAINT CHAMOND",
+    "arbitre": "JOLY Christian"
+  },
+  {
+    "date": "2026-12-15",
     "titre": "Championnat des Yvelines 2026 Séniors Plus et Vétérans r5-7",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73498",
     "cadence": "Lente",
@@ -41662,6 +41846,30 @@
     "cadence": "Lente",
     "lieu": "78 - FONTENAY LE FLEURY",
     "arbitre": "DES COGNETS Yves"
+  },
+  {
+    "date": "2026-12-16",
+    "titre": "Championnat de la Loire 2026-2027 r2-3",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=72870",
+    "cadence": "Lente",
+    "lieu": "42 - SAINT CHAMOND",
+    "arbitre": "JOLY Christian"
+  },
+  {
+    "date": "2026-12-16",
+    "titre": "Championnat des Bouches-du-Rhône Scolaires 2026 des Ecoles - Zone Allauch-Aubagne",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74626",
+    "cadence": "Lente",
+    "lieu": "13 - ALLAUCH",
+    "arbitre": "CHAZEAU Laineur-Loth"
+  },
+  {
+    "date": "2026-12-16",
+    "titre": "Championnat des Bouches-du-Rhône Scolaires 2026 des Ecoles - Zone Marseille 2ème date",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74625",
+    "cadence": "Lente",
+    "lieu": "13 - MARSEILLE",
+    "arbitre": "CHAZEAU Laineur-Loth"
   },
   {
     "date": "2026-12-16",
@@ -41729,6 +41937,14 @@
   },
   {
     "date": "2026-12-16",
+    "titre": "Tournoi interne EAD Decembre 2026 reservé membres club",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74632",
+    "cadence": "Lente",
+    "lieu": "13 - CHATEAURENARD",
+    "arbitre": "VINCENT Cyril"
+  },
+  {
+    "date": "2026-12-16",
     "titre": "Tournoi interne St-Nicolas Fismes 2026 - Lutins",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74200",
     "cadence": "Lente",
@@ -41750,6 +41966,14 @@
     "cadence": "Lente",
     "lieu": "83 - TOURVES",
     "arbitre": "LAZNOVSKY Jean-Yves"
+  },
+  {
+    "date": "2026-12-17",
+    "titre": "Championnat de la Loire 2026-2027 r2-3",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=72870",
+    "cadence": "Lente",
+    "lieu": "42 - SAINT CHAMOND",
+    "arbitre": "JOLY Christian"
   },
   {
     "date": "2026-12-17",
@@ -41809,6 +42033,14 @@
   },
   {
     "date": "2026-12-18",
+    "titre": "Championnat de la Loire 2026-2027 r2-3",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=72870",
+    "cadence": "Lente",
+    "lieu": "42 - SAINT CHAMOND",
+    "arbitre": "JOLY Christian"
+  },
+  {
+    "date": "2026-12-18",
     "titre": "Corsica Chess Club -Groupe C - 2026",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74482",
     "cadence": "Lente",
@@ -41822,6 +42054,14 @@
     "cadence": "Rapide",
     "lieu": "92 - SURESNES",
     "arbitre": "BASTIEN Andre"
+  },
+  {
+    "date": "2026-12-18",
+    "titre": "Le Blitz de Noel 2026 à Foix",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74647",
+    "cadence": "Blitz",
+    "lieu": "09 - FOIX",
+    "arbitre": "FONT Marc"
   },
   {
     "date": "2026-12-18",
@@ -42073,7 +42313,7 @@
   },
   {
     "date": "2026-12-19",
-    "titre": "Championnat de la Loire 2026-2027 r3",
+    "titre": "Championnat de la Loire 2026-2027 r2-3",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=72870",
     "cadence": "Lente",
     "lieu": "42 - SAINT CHAMOND",
@@ -42753,6 +42993,14 @@
   },
   {
     "date": "2026-12-21",
+    "titre": "41ème Open International d'Hiver de Nice",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74618",
+    "cadence": "Lente",
+    "lieu": "06 - NICE",
+    "arbitre": "VILLEGAS Pierre"
+  },
+  {
+    "date": "2026-12-21",
     "titre": "Championnat Interdépartemental Jeunes - Phase Picardie 2026 - U10",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74395",
     "cadence": "Lente",
@@ -42945,6 +43193,22 @@
   },
   {
     "date": "2026-12-22",
+    "titre": "41ème Open International d'Hiver de Nice",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74618",
+    "cadence": "Lente",
+    "lieu": "06 - NICE",
+    "arbitre": "VILLEGAS Pierre"
+  },
+  {
+    "date": "2026-12-22",
+    "titre": "5ème Rapide Amiral du mardi à Marseille",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74598",
+    "cadence": "Rapide",
+    "lieu": "13 - MARSEILLE",
+    "arbitre": "SAVARY Xavier"
+  },
+  {
+    "date": "2026-12-22",
     "titre": "Tournoi de Noël 2026 du Creonnais",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74129",
     "cadence": "Lente",
@@ -43030,6 +43294,14 @@
     "cadence": "Lente",
     "lieu": "54 - VANDOEUVRE LES NANCY",
     "arbitre": "SAVINA Anastasia"
+  },
+  {
+    "date": "2026-12-23",
+    "titre": "41ème Open International d'Hiver de Nice",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74618",
+    "cadence": "Lente",
+    "lieu": "06 - NICE",
+    "arbitre": "VILLEGAS Pierre"
   },
   {
     "date": "2026-12-23",
@@ -43318,6 +43590,14 @@
     "cadence": "Lente",
     "lieu": "13 - MARSEILLE",
     "arbitre": "CHERKI Thomas"
+  },
+  {
+    "date": "2026-12-27",
+    "titre": "Le Rapide de Noel 2026 a Foix",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74648",
+    "cadence": "Rapide",
+    "lieu": "09 - FOIX",
+    "arbitre": "FONT Marc"
   },
   {
     "date": "2026-12-27",
@@ -43694,6 +43974,14 @@
     "cadence": "Lente",
     "lieu": "13 - MARSEILLE",
     "arbitre": "CHERKI Thomas"
+  },
+  {
+    "date": "2026-12-29",
+    "titre": "6ème Rapide Amiral du mardi à Marseille",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74599",
+    "cadence": "Rapide",
+    "lieu": "13 - MARSEILLE",
+    "arbitre": "SAVARY Xavier"
   },
   {
     "date": "2026-12-29",
