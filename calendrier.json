@@ -37289,7 +37289,7 @@
   },
   {
     "date": "2026-11-18",
-    "titre": "129è Rapide d'entrainement FFE Interchess -1700 (conseillé aux débutants adultes jeunes et enfants)",
+    "titre": "129è Rapide d'entrainement FFE Interchess -1700ANNULE",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74285",
     "cadence": "Rapide",
     "lieu": "75 - PARIS",
@@ -38494,14 +38494,6 @@
     "cadence": "Rapide",
     "lieu": "9A - SAINT DENIS",
     "arbitre": "TRAVERS Christophe"
-  },
-  {
-    "date": "2026-11-25",
-    "titre": "505è Rapide FIDE Interchess -1700 (conseillé aux debutants adultes jeuneset enfants)",
-    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74404",
-    "cadence": "Rapide",
-    "lieu": "75 - PARIS",
-    "arbitre": "GRALL Gwenole"
   },
   {
     "date": "2026-11-25",
@@ -39774,6 +39766,14 @@
     "cadence": "Lente",
     "lieu": "74 - ANNECY",
     "arbitre": "TRAVAILLOUX Dimitri"
+  },
+  {
+    "date": "2026-12-04",
+    "titre": "Championnat de France scolaire Phase 1 - île du Nord",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74665",
+    "cadence": "Lente",
+    "lieu": "9C - SAINT MARTIN",
+    "arbitre": "MAROT Philippe"
   },
   {
     "date": "2026-12-04",
