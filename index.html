@@ -41,8 +41,15 @@
     h1 { font-family: 'Playfair Display', Georgia, serif; font-size: clamp(2rem, 6vw, 3.5rem); font-weight: 900; letter-spacing: -0.02em; background: linear-gradient(135deg, var(--gold-l) 0%, var(--gold) 45%, #9A6C20 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 0.5rem; }
     .subtitle { font-size: 0.72rem; color: var(--muted); letter-spacing: 0.22em; text-transform: uppercase; font-weight: 400; }
 
-    .stats-bar { position: relative; z-index: 1; display: flex; justify-content: center; gap: 2.5rem; padding: 1.2rem 1rem; border-bottom: 1px solid rgba(200,151,58,0.08); flex-wrap: wrap; }
-    .stat { text-align: center; }
+    .stats-bar { position: relative; z-index: 1; display: flex; justify-content: center; gap: 1.5rem; padding: 1.1rem 1rem; border-bottom: 1px solid rgba(200,151,58,0.08); flex-wrap: wrap; }
+    .stat { text-align: center; background: transparent; border: 1px solid transparent; border-radius: 12px; padding: 0.45rem 1.1rem; cursor: pointer; font-family: 'Inter', sans-serif; transition: transform 0.18s, background 0.18s, border-color 0.18s, opacity 0.18s; }
+    .stat:hover { background: rgba(255,255,255,0.05); border-color: rgba(240,180,41,0.28); transform: translateY(-2px); }
+    .stat:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+    .stat.inactif { opacity: 0.42; }
+    .stat.inactif:hover { opacity: 0.85; }
+    .stat.actif.stat-blitz { background: rgba(255,107,107,0.12); border-color: rgba(255,107,107,0.6); }
+    .stat.actif.stat-rapide { background: rgba(78,205,196,0.12); border-color: rgba(78,205,196,0.6); }
+    .stat.actif.stat-lente { background: rgba(149,231,126,0.12); border-color: rgba(149,231,126,0.6); }
     .stat-val { font-family: 'Playfair Display', serif; font-size: 1.9rem; font-weight: 700; color: var(--gold); line-height: 1; }
     .stat-lbl { font-size: 0.62rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--muted); margin-top: 3px; }
     .stat-blitz .stat-val { color: var(--blitz); } .stat-rapide .stat-val { color: var(--rapide); } .stat-lente .stat-val { color: var(--lente); }
@@ -137,20 +144,29 @@
 
 <header>
   <span style="font-size:3rem;display:block;margin-bottom:0.4rem;filter:drop-shadow(0 0 20px rgba(200,151,58,0.4));animation:float 4s ease-in-out infinite;">♟</span>
-  <h1>Tournois d'Échecs</h1>
+  <h1>Tournois 64</h1>
   <p class="subtitle">France · Calendrier FFE · À venir</p>
 </header>
 
-<div class="stats-bar">
-  <div class="stat stat-blitz"><div class="stat-val" id="stat-blitz">—</div><div class="stat-lbl">⚡ Blitz</div></div>
-  <div class="stat stat-rapide"><div class="stat-val" id="stat-rapide">—</div><div class="stat-lbl">🕐 Rapide</div></div>
-  <div class="stat stat-lente"><div class="stat-val" id="stat-lente">—</div><div class="stat-lbl">♟ Lente</div></div>
+<div class="stats-bar" role="group" aria-label="Statistiques et filtre rapide par cadence">
+  <button type="button" class="stat stat-blitz" data-cadence="blitz" aria-pressed="false" title="Filtrer par cadence Blitz" onclick="toggleCadenceDepuisStat('blitz')">
+    <div class="stat-val" id="stat-blitz">—</div>
+    <div class="stat-lbl">⚡ Blitz</div>
+  </button>
+  <button type="button" class="stat stat-rapide" data-cadence="rapide" aria-pressed="false" title="Filtrer par cadence Rapide" onclick="toggleCadenceDepuisStat('rapide')">
+    <div class="stat-val" id="stat-rapide">—</div>
+    <div class="stat-lbl">🕐 Rapide</div>
+  </button>
+  <button type="button" class="stat stat-lente" data-cadence="lente" aria-pressed="false" title="Filtrer par cadence Lente" onclick="toggleCadenceDepuisStat('lente')">
+    <div class="stat-val" id="stat-lente">—</div>
+    <div class="stat-lbl">♟ Lente</div>
+  </button>
 </div>
 
 <div class="legende">
-  <div class="legende-item"><span class="legende-dot" style="background:#E05A5A"></span>Blitz <span class="legende-time">≤ 5 min</span></div>
-  <div class="legende-item"><span class="legende-dot" style="background:#4AABCA"></span>Rapide <span class="legende-time">6–30 min</span></div>
-  <div class="legende-item"><span class="legende-dot" style="background:#7FC472"></span>Lente / Classique <span class="legende-time">&gt; 30 min</span></div>
+  <div class="legende-item"><span class="legende-dot" style="background:var(--blitz)"></span>Blitz <span class="legende-time">≤ 5 min</span></div>
+  <div class="legende-item"><span class="legende-dot" style="background:var(--rapide)"></span>Rapide <span class="legende-time">6–30 min</span></div>
+  <div class="legende-item"><span class="legende-dot" style="background:var(--lente)"></span>Lente / Classique <span class="legende-time">&gt; 30 min</span></div>
 </div>
 
 <div class="controles">
@@ -159,12 +175,12 @@
     <input type="text" id="barre-recherche" class="recherche" placeholder="Ville, département…" oninput="chercherTexte()">
   </div>
   <div class="sep"></div>
-  <button class="filtre-btn actif" onclick="changerCadence('tout', this)">Toutes</button>
-  <button class="filtre-btn blitz" onclick="changerCadence('blitz', this)">⚡ Blitz</button>
-  <button class="filtre-btn rapide" onclick="changerCadence('rapide', this)">🕐 Rapide</button>
-  <button class="filtre-btn lente" onclick="changerCadence('lente', this)">♟ Lente</button>
+  <button type="button" class="filtre-btn actif" data-cadence="tout" aria-pressed="true" onclick="changerCadence('tout')">Toutes</button>
+  <button type="button" class="filtre-btn blitz" data-cadence="blitz" aria-pressed="false" onclick="changerCadence('blitz')">⚡ Blitz</button>
+  <button type="button" class="filtre-btn rapide" data-cadence="rapide" aria-pressed="false" onclick="changerCadence('rapide')">🕐 Rapide</button>
+  <button type="button" class="filtre-btn lente" data-cadence="lente" aria-pressed="false" onclick="changerCadence('lente')">♟ Lente</button>
   <div class="sep"></div>
-  <button class="filtre-btn" id="btn-vue" onclick="basculerVue()">🗺️ Vue Carte</button>
+  <button type="button" class="filtre-btn" id="btn-vue" onclick="basculerVue()">🗺️ Vue Carte</button>
 </div>
 
 <div id="calendrier"></div>
@@ -195,22 +211,35 @@
 </div>
 
 <script>
-  const CADENCE_COLORS = { blitz:'#E05A5A', rapide:'#4AABCA', lente:'#7FC472' };
+  const CADENCE_COLORS = { blitz:'#FF6B6B', rapide:'#4ECDC4', lente:'#95E77E' };
   const MOIS = ['jan.','fév.','mar.','avr.','mai','juin','juil.','août','sep.','oct.','nov.','déc.'];
   const JOURS = ['dim.','lun.','mar.','mer.','jeu.','ven.','sam.'];
 
   let tousLesTournois = []; let cadenceActuelle = 'tout'; let texteActuel = '';
   let modeCarte = false; let maCarteLeaflet = null; let groupePions = null;
+  let renduCarteId = 0;
 
   function fmtDate(s) {
     const d = new Date(s + 'T12:00:00');
     return `${JOURS[d.getDay()]} ${d.getDate()} ${MOIS[d.getMonth()]} ${d.getFullYear()}`;
   }
 
+  function dateLocaleISO(d = new Date()) {
+    const annee = d.getFullYear();
+    const mois = String(d.getMonth() + 1).padStart(2, '0');
+    const jour = String(d.getDate()).padStart(2, '0');
+    return `${annee}-${mois}-${jour}`;
+  }
+
   function detecterCadence(t) {
+    const brute = (t.cadence || '').trim().toLowerCase();
+    if (brute === 'blitz') return 'blitz';
+    if (brute === 'rapide' || brute === 'semi-rapide' || brute === 'semi rapide') return 'rapide';
+    if (brute === 'lente' || brute === 'lent' || brute === 'classique') return 'lente';
+
     const titre = (t.titre || '').toLowerCase();
     if (titre.includes('blitz')) return 'blitz';
-    if (titre.includes('rapide')) return 'rapide';
+    if (titre.includes('semi-rapide') || titre.includes('semi rapide') || titre.includes('rapide')) return 'rapide';
     return 'lente';
   }
 
@@ -250,11 +279,29 @@
       document.getElementById('calendrier').innerHTML = `<div class="vide"><div class="vide-icon">⚠️</div><p>Impossible de charger les données.</p></div>`;
     });
 
-  function changerCadence(c, btn) {
+  function synchroniserBoutonsCadence() {
+    document.querySelectorAll('.filtre-btn[data-cadence]').forEach(b => {
+      const actif = b.dataset.cadence === cadenceActuelle;
+      b.classList.toggle('actif', actif);
+      b.setAttribute('aria-pressed', String(actif));
+    });
+
+    document.querySelectorAll('.stat[data-cadence]').forEach(s => {
+      const actif = s.dataset.cadence === cadenceActuelle;
+      s.classList.toggle('actif', actif);
+      s.classList.toggle('inactif', cadenceActuelle !== 'tout' && !actif);
+      s.setAttribute('aria-pressed', String(actif));
+    });
+  }
+
+  function changerCadence(c) {
     cadenceActuelle = c;
-    document.querySelectorAll('.filtre-btn:not(#btn-vue)').forEach(b => b.classList.remove('actif'));
-    btn.classList.add('actif');
+    synchroniserBoutonsCadence();
     appliquerFiltres();
+  }
+
+  function toggleCadenceDepuisStat(c) {
+    changerCadence(cadenceActuelle === c ? 'tout' : c);
   }
 
   function chercherTexte() {
@@ -263,19 +310,26 @@
   }
 
   function appliquerFiltres() {
-    const today = new Date(); today.setHours(0,0,0,0);
-    let liste = tousLesTournois.filter(t => new Date(t.date) >= today);
+    const aujourdhui = dateLocaleISO();
+    let listeRecherche = tousLesTournois.filter(t => t.date >= aujourdhui);
 
-    if (cadenceActuelle !== 'tout') liste = liste.filter(t => t.cadence === cadenceActuelle);
-    if (texteActuel.trim()) {
-      liste = liste.filter(t => (t.lieu || '').toLowerCase().includes(texteActuel) || (t.titre || '').toLowerCase().includes(texteActuel));
+    const recherche = texteActuel.trim();
+    if (recherche) {
+      listeRecherche = listeRecherche.filter(t =>
+        (t.lieu || '').toLowerCase().includes(recherche) ||
+        (t.titre || '').toLowerCase().includes(recherche)
+      );
     }
 
-    liste.sort((a,b) => new Date(a.date) - new Date(b.date));
-    
-    document.getElementById('stat-blitz').textContent = liste.filter(t => t.cadence === 'blitz').length;
-    document.getElementById('stat-rapide').textContent = liste.filter(t => t.cadence === 'rapide').length;
-    document.getElementById('stat-lente').textContent = liste.filter(t => t.cadence === 'lente').length;
+    document.getElementById('stat-blitz').textContent = listeRecherche.filter(t => t.cadence === 'blitz').length;
+    document.getElementById('stat-rapide').textContent = listeRecherche.filter(t => t.cadence === 'rapide').length;
+    document.getElementById('stat-lente').textContent = listeRecherche.filter(t => t.cadence === 'lente').length;
+
+    let liste = cadenceActuelle === 'tout'
+      ? listeRecherche.slice()
+      : listeRecherche.filter(t => t.cadence === cadenceActuelle);
+
+    liste.sort((a,b) => a.date.localeCompare(b.date));
 
     if (modeCarte) afficherSurCarte(liste); else afficherGrille(liste);
   }
@@ -306,6 +360,8 @@
           setTimeout(() => { maCarteLeaflet.invalidateSize(); }, 200);
           appliquerFiltres();
       } else {
+          renduCarteId++;
+          document.getElementById('carte-loading').style.display = 'none';
           btn.innerHTML = '🗺️ Vue Carte'; btn.classList.remove('actif');
           document.getElementById('carte-container').style.display = 'none'; 
           document.getElementById('calendrier').style.display = 'grid';
@@ -315,6 +371,7 @@
 
   async function afficherSurCarte(liste) {
       if(!groupePions) return;
+      const monRenduId = ++renduCarteId;
       groupePions.clearLayers();
 
       let villesUniques = {};
@@ -326,61 +383,71 @@
       });
 
       let listeVilles = Object.keys(villesUniques);
-      
-      document.getElementById('carte-loading').style.display = 'block';
+      const loadingEl = document.getElementById('carte-loading');
+
+      if (listeVilles.length === 0) {
+          loadingEl.style.display = 'none';
+          return;
+      }
+
+      loadingEl.style.display = 'block';
       document.getElementById('carte-total').textContent = listeVilles.length;
       let compteur = 0;
 
       for (const ville of listeVilles) {
+          if (monRenduId !== renduCarteId || !modeCarte) return;
           compteur++;
           document.getElementById('carte-progress').textContent = compteur;
-          
+
           const tournoisIci = villesUniques[ville];
-          
-          if (tournoisIci[0].coords === undefined) {
+          const sansCoords = tournoisIci.filter(t => t.coords === undefined);
+
+          if (sansCoords.length > 0) {
               let memoireGps = localStorage.getItem('gps_' + ville);
-              
+
               if (memoireGps && memoireGps !== 'false') {
                   let gps = JSON.parse(memoireGps);
-                  tournoisIci.forEach(t => {
+                  sansCoords.forEach(t => {
                       let decLat = (Math.random() - 0.5) * 0.025;
                       let decLon = (Math.random() - 0.5) * 0.025;
                       t.coords = [gps[1] + decLat, gps[0] + decLon];
-                      placerUnPion(t);
                   });
               } else if (memoireGps === 'false') {
-                  tournoisIci.forEach(t => t.coords = false);
+                  sansCoords.forEach(t => t.coords = false);
               } else {
                   try {
                       const r = await fetch(`https://api-adresse.data.gouv.fr/search/?q=${encodeURIComponent(ville)}&limit=1`);
                       const res = await r.json();
-                      
+                      if (monRenduId !== renduCarteId || !modeCarte) return;
+
                       if (res.features && res.features.length > 0) {
                           const gps = res.features[0].geometry.coordinates;
-                          localStorage.setItem('gps_' + ville, JSON.stringify(gps)); 
-                          
-                          tournoisIci.forEach(t => {
+                          localStorage.setItem('gps_' + ville, JSON.stringify(gps));
+
+                          sansCoords.forEach(t => {
                               let decLat = (Math.random() - 0.5) * 0.025;
                               let decLon = (Math.random() - 0.5) * 0.025;
                               t.coords = [gps[1] + decLat, gps[0] + decLon];
-                              placerUnPion(t);
                           });
-                      } else { 
-                          tournoisIci.forEach(t => t.coords = false); 
+                      } else {
+                          sansCoords.forEach(t => t.coords = false);
                           localStorage.setItem('gps_' + ville, 'false');
                       }
-                  } catch(e) { 
-                      tournoisIci.forEach(t => t.coords = false); 
+                  } catch(e) {
+                      sansCoords.forEach(t => t.coords = false);
                   }
-                  
+
                   await new Promise(resolve => setTimeout(resolve, 80));
+                  if (monRenduId !== renduCarteId || !modeCarte) return;
               }
-          } else {
-              tournoisIci.forEach(t => { if(t.coords) placerUnPion(t); });
           }
+
+          tournoisIci.forEach(t => { if(t.coords) placerUnPion(t); });
       }
-      
-      setTimeout(() => { document.getElementById('carte-loading').style.display = 'none'; }, 1000);
+
+      setTimeout(() => {
+          if (monRenduId === renduCarteId) loadingEl.style.display = 'none';
+      }, 600);
   }
 
   function placerUnPion(t) {
