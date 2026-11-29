@@ -33105,14 +33105,6 @@
   },
   {
     "date": "2026-10-31",
-    "titre": "44e open Fide de Domloup - Tournoi F",
-    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73506",
-    "cadence": "Lente",
-    "lieu": "35 - DOMLOUP",
-    "arbitre": "AUBRY Pascal"
-  },
-  {
-    "date": "2026-10-31",
     "titre": "491è Rapide FIDE Interchess -2000 (conseillé aux debutants adultes jeunes et enfants)",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73903",
     "cadence": "Rapide",
@@ -33387,14 +33379,6 @@
     "date": "2026-11-01",
     "titre": "44e open Fide de Domloup - Tournoi E",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73505",
-    "cadence": "Lente",
-    "lieu": "35 - DOMLOUP",
-    "arbitre": "AUBRY Pascal"
-  },
-  {
-    "date": "2026-11-01",
-    "titre": "44e open Fide de Domloup - Tournoi F",
-    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73506",
     "cadence": "Lente",
     "lieu": "35 - DOMLOUP",
     "arbitre": "AUBRY Pascal"
@@ -34561,6 +34545,14 @@
   },
   {
     "date": "2026-11-14",
+    "titre": "Ain Jeunes 2027 - Benjamins (U14)",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74367",
+    "cadence": "Lente",
+    "lieu": "01 - FERNEY VOLTAIRE",
+    "arbitre": "LALIEU Charles"
+  },
+  {
+    "date": "2026-11-14",
     "titre": "Ain Jeunes 2027 - Cadets-Juniors (U20)",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74369",
     "cadence": "Lente",
@@ -34771,6 +34763,14 @@
     "date": "2026-11-14",
     "titre": "Championnat Seine Maritime 2026 U08",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73516",
+    "cadence": "Lente",
+    "lieu": "76 - GONFREVILLE L'ORCHER",
+    "arbitre": "VAUGEOIS Stephane"
+  },
+  {
+    "date": "2026-11-14",
+    "titre": "Championnat Seine Maritime 2026 U10",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73517",
     "cadence": "Lente",
     "lieu": "76 - GONFREVILLE L'ORCHER",
     "arbitre": "VAUGEOIS Stephane"
@@ -35726,6 +35726,14 @@
     "cadence": "Rapide",
     "lieu": "75 - PARIS",
     "arbitre": "GRALL Gwenole"
+  },
+  {
+    "date": "2026-11-15",
+    "titre": "Ain Jeunes 2027 - Benjamins (U14)",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74367",
+    "cadence": "Lente",
+    "lieu": "01 - FERNEY VOLTAIRE",
+    "arbitre": "LALIEU Charles"
   },
   {
     "date": "2026-11-15",
@@ -37625,7 +37633,7 @@
   },
   {
     "date": "2026-11-21",
-    "titre": "ANNULÉ Championnat jeunes de Haute-Loire U08-U10",
+    "titre": "ANNULÉ Championnat jeunes de Haute-Loire U08-U10 ANNULE",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73897",
     "cadence": "Lente",
     "lieu": "43 - BRIOUDE",
@@ -37747,14 +37755,6 @@
     "date": "2026-11-21",
     "titre": "Manche Jeunes 2026 U18",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74091",
-    "cadence": "Lente",
-    "lieu": "50 - CHERBOURG",
-    "arbitre": "BENETEAU Hubert"
-  },
-  {
-    "date": "2026-11-21",
-    "titre": "Manche Jeunes 2026 U20",
-    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74092",
     "cadence": "Lente",
     "lieu": "50 - CHERBOURG",
     "arbitre": "BENETEAU Hubert"
@@ -38161,6 +38161,14 @@
   },
   {
     "date": "2026-11-22",
+    "titre": "Championnat jeunes 04-05 2026 U14",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74496",
+    "cadence": "Lente",
+    "lieu": "04 - CHATEAU ARNOUX SAINT AUBAN",
+    "arbitre": "DE ANDRES OTERINO Ca"
+  },
+  {
+    "date": "2026-11-22",
     "titre": "Championnat jeunes 04-05 2026 U16",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74497",
     "cadence": "Lente",
@@ -38257,14 +38265,6 @@
   },
   {
     "date": "2026-11-22",
-    "titre": "Manche Jeunes 2026 U20",
-    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74092",
-    "cadence": "Lente",
-    "lieu": "50 - CHERBOURG",
-    "arbitre": "BENETEAU Hubert"
-  },
-  {
-    "date": "2026-11-22",
     "titre": "Open 13 - Marseille 2026-27 (-2200) r3-4",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73155",
     "cadence": "Lente",
@@ -38326,6 +38326,14 @@
     "cadence": "Lente",
     "lieu": "13 - MARSEILLE",
     "arbitre": "BEDHOUCHE Sadek"
+  },
+  {
+    "date": "2026-11-23",
+    "titre": "7eme tournoi interne de Poissy",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74281",
+    "cadence": "Lente",
+    "lieu": "78 - POISSY",
+    "arbitre": "PLANTET Marc"
   },
   {
     "date": "2026-11-23",
@@ -38406,6 +38414,14 @@
     "cadence": "Lente",
     "lieu": "93 - PANTIN",
     "arbitre": "AZZEGAG Jocelyn"
+  },
+  {
+    "date": "2026-11-24",
+    "titre": "7eme tournoi interne de Poissy",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74281",
+    "cadence": "Lente",
+    "lieu": "78 - POISSY",
+    "arbitre": "PLANTET Marc"
   },
   {
     "date": "2026-11-24",
@@ -38497,11 +38513,19 @@
   },
   {
     "date": "2026-11-25",
-    "titre": "506è Rapide FIDE Intercchess -2000 (conseillé aux debutants adultes jeuneset enfants)",
+    "titre": "506è Rapide FIDE Interchess -2000 (conseillé aux debutants adultes jeuneset enfants)",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74405",
     "cadence": "Rapide",
     "lieu": "75 - PARIS",
     "arbitre": "GRALL Gwenole"
+  },
+  {
+    "date": "2026-11-25",
+    "titre": "7eme tournoi interne de Poissy",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74281",
+    "cadence": "Lente",
+    "lieu": "78 - POISSY",
+    "arbitre": "PLANTET Marc"
   },
   {
     "date": "2026-11-25",
@@ -41161,11 +41185,27 @@
   },
   {
     "date": "2026-12-09",
+    "titre": "10ème Rapide du collège Saint-Charles",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74714",
+    "cadence": "Rapide",
+    "lieu": "9A - SAINT PIERRE",
+    "arbitre": "NASSAU Bertrand"
+  },
+  {
+    "date": "2026-12-09",
     "titre": "130è Rapide d'entrainement FFE Interchess de 3 rondes -2000",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74669",
     "cadence": "Rapide",
     "lieu": "75 - PARIS",
     "arbitre": "PHAM Hieu Tuong"
+  },
+  {
+    "date": "2026-12-09",
+    "titre": "3ème Rapide du collège Terre Sainte",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74713",
+    "cadence": "Rapide",
+    "lieu": "9A - SAINT PIERRE",
+    "arbitre": "DEURVILLIER Martial"
   },
   {
     "date": "2026-12-09",
@@ -41542,6 +41582,14 @@
     "cadence": "Lente",
     "lieu": "73 - AIX LES BAINS",
     "arbitre": "FRION Sandrine"
+  },
+  {
+    "date": "2026-12-12",
+    "titre": "2ème Rapide interne LTSP 2026",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74715",
+    "cadence": "Rapide",
+    "lieu": "9A - SAINT PIERRE",
+    "arbitre": "NASSAU Bertrand"
   },
   {
     "date": "2026-12-12",
