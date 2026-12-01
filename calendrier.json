@@ -40973,7 +40973,7 @@
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74574",
     "cadence": "Rapide",
     "lieu": "9A - SAINT GILLES",
-    "arbitre": "LASCELLES LLOYD Haro"
+    "arbitre": "LUTARD Florian"
   },
   {
     "date": "2026-12-06",
@@ -41318,6 +41318,22 @@
     "cadence": "Lente",
     "lieu": "2B - BASTIA",
     "arbitre": "ORSONI Jean-Philippe"
+  },
+  {
+    "date": "2026-12-09",
+    "titre": "Scolaire Collèges MALESTROIT St Julien 2027",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74743",
+    "cadence": "Lente",
+    "lieu": "56 - MALESTROIT",
+    "arbitre": "GEORGET Patrice"
+  },
+  {
+    "date": "2026-12-09",
+    "titre": "Scolaire Ecoles MALESTROIT St Julien 2027",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74742",
+    "cadence": "Lente",
+    "lieu": "56 - MALESTROIT",
+    "arbitre": "GEORGET Patrice"
   },
   {
     "date": "2026-12-09",
