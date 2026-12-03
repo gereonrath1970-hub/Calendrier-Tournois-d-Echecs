@@ -40393,6 +40393,14 @@
   },
   {
     "date": "2026-12-05",
+    "titre": "Tournoi du Cavalier Rouge - Téléthon 2026",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74818",
+    "cadence": "Lente",
+    "lieu": "92 - CLAMART",
+    "arbitre": "TRAN Raymond"
+  },
+  {
+    "date": "2026-12-05",
     "titre": "Tournoi du mercredi Grenoble – Hiver 2027 r1-3 (-2400)",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=72937",
     "cadence": "Lente",
@@ -41825,6 +41833,14 @@
   },
   {
     "date": "2026-12-12",
+    "titre": "Circuit Rapide Jeunes Isère 2026 - étape 1",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74811",
+    "cadence": "Rapide",
+    "lieu": "38 - BOURGOIN JALLIEU",
+    "arbitre": "ZAGALA Michel"
+  },
+  {
+    "date": "2026-12-12",
     "titre": "Corsica Chess Club -Groupe C - 2026",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74482",
     "cadence": "Lente",
@@ -41838,6 +41854,14 @@
     "cadence": "Lente",
     "lieu": "54 - VANDOEUVRE LES NANCY",
     "arbitre": "SAVINA Anastasia"
+  },
+  {
+    "date": "2026-12-12",
+    "titre": "Grand prix Feminin du Val de Marne Saison 2026-20267 Etape 1",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74773",
+    "cadence": "Lente",
+    "lieu": "94 - CHAMPIGNY SUR MARNE",
+    "arbitre": "BOGDANOVSKY Sonia"
   },
   {
     "date": "2026-12-12",
@@ -42065,6 +42089,14 @@
   },
   {
     "date": "2026-12-14",
+    "titre": "Rapide des Makes 2026",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74762",
+    "cadence": "Rapide",
+    "lieu": "9A - SAINT LOUIS",
+    "arbitre": "LASCELLES LLOYD Haro"
+  },
+  {
+    "date": "2026-12-14",
     "titre": "Tournoi des séniors du LOE du lundi 14 décembre 2026",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73762",
     "cadence": "Lente",
@@ -42113,11 +42145,27 @@
   },
   {
     "date": "2026-12-15",
+    "titre": "Rapide Ecole de Pont d'Yves 2026",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74759",
+    "cadence": "Rapide",
+    "lieu": "9A - LE TAMPON",
+    "arbitre": "DEURVILLIER Laetitia"
+  },
+  {
+    "date": "2026-12-15",
     "titre": "Tournoi du mercredi Grenoble – Hiver 2027 r1-3 (-2400)",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=72937",
     "cadence": "Lente",
     "lieu": "38 - GRENOBLE",
     "arbitre": "SALINAS Pierre"
+  },
+  {
+    "date": "2026-12-16",
+    "titre": "132è Rapide d'entrainement FFE Interchess de 3 Rondes -2000",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74760",
+    "cadence": "Rapide",
+    "lieu": "75 - PARIS",
+    "arbitre": "PHAM Hieu Tuong"
   },
   {
     "date": "2026-12-16",
@@ -42270,6 +42318,14 @@
     "cadence": "Lente",
     "lieu": "83 - TOURVES",
     "arbitre": "LAZNOVSKY Jean-Yves"
+  },
+  {
+    "date": "2026-12-17",
+    "titre": "133è Rapide d'entrainement FFE Interchess de 3 Rondes -2200",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74761",
+    "cadence": "Rapide",
+    "lieu": "75 - PARIS",
+    "arbitre": "PHAM Hieu Tuong"
   },
   {
     "date": "2026-12-17",
@@ -43297,6 +43353,14 @@
   },
   {
     "date": "2026-12-20",
+    "titre": "Tournoi de Noël du Pays de Gex 2027",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74721",
+    "cadence": "Lente",
+    "lieu": "01 - GEX",
+    "arbitre": "LALIEU Charles"
+  },
+  {
+    "date": "2026-12-20",
     "titre": "Tournoi interne la Dame Noire 2026-27 jeunes r2-3",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73249",
     "cadence": "Lente",
@@ -43505,6 +43569,14 @@
   },
   {
     "date": "2026-12-21",
+    "titre": "Tournoi de Noël du Pays de Gex 2027",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74721",
+    "cadence": "Lente",
+    "lieu": "01 - GEX",
+    "arbitre": "LALIEU Charles"
+  },
+  {
+    "date": "2026-12-21",
     "titre": "Tournoi interne échiquier nîmois 2026-27 r2",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74123",
     "cadence": "Lente",
@@ -43601,6 +43673,14 @@
   },
   {
     "date": "2026-12-22",
+    "titre": "Tournoi de Noël du Pays de Gex 2027",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74721",
+    "cadence": "Lente",
+    "lieu": "01 - GEX",
+    "arbitre": "LALIEU Charles"
+  },
+  {
+    "date": "2026-12-22",
     "titre": "Tournoi interne ASPTT Metz 2026-27 r2",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73953",
     "cadence": "Lente",
@@ -43694,6 +43774,22 @@
     "cadence": "Lente",
     "lieu": "33 - CREON",
     "arbitre": "ABOUD Tony"
+  },
+  {
+    "date": "2026-12-23",
+    "titre": "Tournoi de Noël du Pays de Gex 2027",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74721",
+    "cadence": "Lente",
+    "lieu": "01 - GEX",
+    "arbitre": "LALIEU Charles"
+  },
+  {
+    "date": "2026-12-24",
+    "titre": "Tournoi de Noël du Pays de Gex 2027",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74721",
+    "cadence": "Lente",
+    "lieu": "01 - GEX",
+    "arbitre": "LALIEU Charles"
   },
   {
     "date": "2026-12-26",
