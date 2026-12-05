@@ -42417,6 +42417,14 @@
   },
   {
     "date": "2026-12-18",
+    "titre": "2er tournoi du 25ème anniversaire d'Alexis Cahen",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74854",
+    "cadence": "Lente",
+    "lieu": "57 - METZ",
+    "arbitre": "DILLENSCHNEIDER Erne"
+  },
+  {
+    "date": "2026-12-18",
     "titre": "600e Rapide Fide du Canal",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=72652",
     "cadence": "Rapide",
@@ -42438,6 +42446,14 @@
     "cadence": "Blitz",
     "lieu": "30 - NIMES",
     "arbitre": "FOSSELLA Manuel"
+  },
+  {
+    "date": "2026-12-18",
+    "titre": "Blitz de décembre 2026 de Metz Fischer",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74884",
+    "cadence": "Blitz",
+    "lieu": "57 - METZ",
+    "arbitre": "PUCHER Sebastien"
   },
   {
     "date": "2026-12-18",
@@ -42521,6 +42537,14 @@
   },
   {
     "date": "2026-12-18",
+    "titre": "Tournoi interne de blitz d’Echec et Max !",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74873",
+    "cadence": "Blitz",
+    "lieu": "54 - SAINT MAX",
+    "arbitre": "SCHMITT Nicolas"
+  },
+  {
+    "date": "2026-12-18",
     "titre": "Trophée des Rois de l'ECA 2026",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74810",
     "cadence": "Lente",
@@ -42590,6 +42614,14 @@
     "cadence": "Lente",
     "lieu": "67 - LIMERSHEIM",
     "arbitre": "HEDDACHE Rachid"
+  },
+  {
+    "date": "2026-12-19",
+    "titre": "21è Marathon Rapide FIDE Interchess",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74849",
+    "cadence": "Rapide",
+    "lieu": "75 - PARIS",
+    "arbitre": "GRALL Gwenole"
   },
   {
     "date": "2026-12-19",
@@ -42726,6 +42758,22 @@
     "cadence": "Rapide",
     "lieu": "59 - GRANDE SYNTHE",
     "arbitre": "LE ROL Eric"
+  },
+  {
+    "date": "2026-12-19",
+    "titre": "521è Rapide FIDE Interchess -1700 (conseillé aux débutants adultes jeunes et enfants)",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74847",
+    "cadence": "Rapide",
+    "lieu": "75 - PARIS",
+    "arbitre": "GRALL Gwenole"
+  },
+  {
+    "date": "2026-12-19",
+    "titre": "522è Rapide FIDE Interchess -2000 (conseillé aux débutants adultes jeunes et enfants)",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74848",
+    "cadence": "Rapide",
+    "lieu": "75 - PARIS",
+    "arbitre": "GRALL Gwenole"
   },
   {
     "date": "2026-12-19",
@@ -43001,6 +43049,22 @@
   },
   {
     "date": "2026-12-19",
+    "titre": "Rapide Interne de noël 2026 de Sanary",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74871",
+    "cadence": "Rapide",
+    "lieu": "83 - SANARY SUR MER",
+    "arbitre": "BRONGERS Henk"
+  },
+  {
+    "date": "2026-12-19",
+    "titre": "Rapide de Noël des THF 2026",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74855",
+    "cadence": "Rapide",
+    "lieu": "02 - SAINT QUENTIN",
+    "arbitre": "BRACQ Gregory"
+  },
+  {
+    "date": "2026-12-19",
     "titre": "Rapide mensuel du CEIT décembre 2026",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74543",
     "cadence": "Rapide",
@@ -43014,6 +43078,14 @@
     "cadence": "Rapide",
     "lieu": "10 - VERRIERES",
     "arbitre": "CHANTIER Pierre"
+  },
+  {
+    "date": "2026-12-19",
+    "titre": "Tournoi de Noel 2026 - Tournoi rapide interne de Cognac",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74883",
+    "cadence": "Rapide",
+    "lieu": "16 - COGNAC",
+    "arbitre": "PREUX Paul-Olivier"
   },
   {
     "date": "2026-12-19",
@@ -43097,6 +43169,14 @@
   },
   {
     "date": "2026-12-20",
+    "titre": "134è Blitz FIDE Interchess",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74852",
+    "cadence": "Blitz",
+    "lieu": "75 - PARIS",
+    "arbitre": "GRALL Gwenole"
+  },
+  {
+    "date": "2026-12-20",
     "titre": "17e Open International de Corbas tournoi A",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=72288",
     "cadence": "Lente",
@@ -43161,11 +43241,27 @@
   },
   {
     "date": "2026-12-20",
+    "titre": "2eme tournoi rapide jeunes de Metz Benko (-18 ans)",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74860",
+    "cadence": "Rapide",
+    "lieu": "57 - METZ",
+    "arbitre": "DILLENSCHNEIDER Erne"
+  },
+  {
+    "date": "2026-12-20",
     "titre": "2éme Rapide International de Noisiel",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=72614",
     "cadence": "Rapide",
     "lieu": "77 - NOISIEL",
     "arbitre": "AZZEGAG Jocelyn"
+  },
+  {
+    "date": "2026-12-20",
+    "titre": "309è Open FIDE Interchess de de 3 Rondes -1800",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74850",
+    "cadence": "Lente",
+    "lieu": "75 - PARIS",
+    "arbitre": "GRALL Gwenole"
   },
   {
     "date": "2026-12-20",
@@ -43262,6 +43358,14 @@
     "cadence": "Lente",
     "lieu": "03 - HURIEL",
     "arbitre": "BONNICHON Arnaud"
+  },
+  {
+    "date": "2026-12-20",
+    "titre": "523è Rapide FIDE Interchess",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74851",
+    "cadence": "Rapide",
+    "lieu": "75 - PARIS",
+    "arbitre": "GRALL Gwenole"
   },
   {
     "date": "2026-12-20",
@@ -44110,6 +44214,14 @@
     "cadence": "Lente",
     "lieu": "01 - GEX",
     "arbitre": "LALIEU Charles"
+  },
+  {
+    "date": "2026-12-26",
+    "titre": "10e blitz de Chambéry",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74886",
+    "cadence": "Blitz",
+    "lieu": "73 - CHAMBERY",
+    "arbitre": "FRION Sandrine"
   },
   {
     "date": "2026-12-26",
@@ -45014,5 +45126,13 @@
     "cadence": "Lente",
     "lieu": "69 - LYON",
     "arbitre": "MATHIEU Christophe"
+  },
+  {
+    "date": "2026-12-31",
+    "titre": "Tournoi de Nouvel An 2026 du CE-Strasbourg",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74887",
+    "cadence": "Lente",
+    "lieu": "67 - STRASBOURG",
+    "arbitre": "BOUDART Thierry"
   }
 ]
